@@ -1,0 +1,24 @@
+{
+  "development": {
+    "username": "lele",
+    "password": "123",
+    "database": "grosirin_db",
+    "host": "127.0.0.1",
+    "dialect": "mysql",
+    "logging": false
+  },
+  "test": {
+    "username": "lele",
+    "password": "123",
+    "database": "grosirin_db_test",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "lele",
+    "password": "123",
+    "database": "grosirin_db",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  }
+}
